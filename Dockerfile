@@ -11,8 +11,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=Helium \
-    NO_GAMEPAD=true \
-    NO_DECOR=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
