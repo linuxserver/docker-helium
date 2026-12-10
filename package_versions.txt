@@ -100,7 +100,7 @@ gvfs-common                     1.57.2-2+deb13u1                      deb
 gvfs-daemons                    1.57.2-2+deb13u1                      deb       
 gvfs-libs                       1.57.2-2+deb13u1                      deb       
 gzip                            1.13-1+deb13u1                        deb       
-helium-bin                      0.22.7.1-1                            deb       
+helium-bin                      0.23.1.1-1                            deb       
 hicolor-icon-theme              0.18-2                                deb       
 hostname                        3.25                                  deb       
 htop                            3.4.1-5                               deb       
